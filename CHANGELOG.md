@@ -1,3 +1,9 @@
+# [1.4.0](https://github.com/colac/homelab-proxmox-workloads/compare/v1.3.0...v1.4.0) (2026-12-28)
+
+### Features
+
+* **nextcloud:** give the Nextcloud VM the AI agent's account ([3a6106b](https://github.com/colac/homelab-proxmox-workloads/commit/3a6106bd5b328a6b5e8f6544cf5217cd5358e981))
+
 # [1.3.0](https://github.com/colac/homelab-proxmox-workloads/compare/v1.2.0...v1.3.0) (2026-10-23)
 
 
